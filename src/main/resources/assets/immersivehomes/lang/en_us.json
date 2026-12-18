@@ -1,0 +1,17 @@
+{
+  "recall.popup.immersivehomes.overworld_locked": "This item can only be used in the overworld.",
+  "recall.popup.immersivehomes.low_health": "You're below half health!",
+  "recall.popup.immersivehomes.no_recall": "You have no recall set.",
+  "recall.popup.immersivehomes.missing_lodestone": "Your lodestone is missing!",
+  "recall.popup.immersivehomes.level_missing": "Your recall level doesn't exist(?)",
+  "recall.popup.immersivehomes.done": "You found your way home!",
+  "recall.popup.immersivehomes.spawn": "You found your way to the beginning!!",
+  "recall.popup.immersivehomes.no_charge": "You need to charge it first!",
+  "recall.popup.immersivehomes.use_hint": "It seems to require a guiding force.",
+  "recall.popup.immersivehomes.set_anchor": "The mirror will guide you home in times of need.",
+  "recall.immersivehomes.charge_tooltip": "Charge: ",
+  "recall.immersivehomes.upgrades_tooltip": "Upgrades: ",
+  "text.immersivehomes.upgraded_prefix": "Magic",
+  "item.immersivehomes.recall_mirror": "Recall Mirror",
+  "item.immersivehomes.spawn_necklace": "Spawn Necklace"
+}
